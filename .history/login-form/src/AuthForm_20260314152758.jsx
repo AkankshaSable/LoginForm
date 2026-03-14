@@ -1,0 +1,19 @@
+import React from 'react'
+
+
+export default function AuthForm(){
+  const [isLogin,setLogin]=useSate(true);
+  return(
+    <div className='container'>
+      <div className='form-container'>
+        <div className='form-toggle'>
+          <button clasName={isLogin ?'active':""}onClick={()=>setLogin(true
+
+          )}>Login</button>
+          <button className={!isLogin ? 'active':""}onCl>SignUp</button>
+        </div>
+      </div>
+     < AuthForm/>
+    </div>
+  )
+}

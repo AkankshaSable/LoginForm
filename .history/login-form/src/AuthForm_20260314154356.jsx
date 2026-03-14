@@ -1,0 +1,29 @@
+import React from 'react'
+
+
+export default function AuthForm(){
+  const [isLogin,setLogin]=useState(true);
+  return(
+    <div className='container'>
+      <div className='form-container'>
+        <div className='form-toggle'>
+          <button clasName={isLogin ?'active':""}onClick={()=>setLogin(true
+
+          )}>Login</button>
+          <button className={!isLogin ? 'active':""}onClick={()=>setLogin(false)}>SignUp</button>
+        </div>
+        {isLogin ? <>
+            <div className='form'>
+              <h2>Login Form</h2>
+              <input type='email' placeholder ='Email'/>
+              <input type='password' placeholder='Password'/>
+              <a href='#'>Forget Password</a>
+              <button>Login</button>
+
+              <p>Not a Member? <a href='#' onClick>Signup now</a></p>
+        </div>
+        </>:""}
+      </div>
+     </div>
+  )
+}
